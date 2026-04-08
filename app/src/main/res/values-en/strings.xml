@@ -132,4 +132,14 @@
     <string name="about_no">686</string>
     <string name="about_portfolio">Portfolio</string>
     <string name="about_close">Close</string>
+
+    <!-- Delete Account -->
+    <string name="delete_account">Delete Account</string>
+    <string name="delete_account_desc">Permanently deletes all your data</string>
+    <string name="delete_account_confirm">Are you sure you want to delete your account? This action cannot be undone and all your data will be deleted.</string>
+    <string name="delete_account_success">Your account and all data have been successfully deleted</string>
+    <string name="delete_account_error">An error occurred while deleting the account</string>
+
+    <!-- Identity Update -->
+    <string name="serial_no">Serial No</string>
 </resources>
