@@ -20,7 +20,11 @@ Security is the core of Nwexy Manager.
 
 ## 📱 Screenshots
 
-*Coming soon...*
+<p align="center">
+  <img src="assets/login_screen.png" width="30%" />
+  <img src="assets/register_screen.png" width="30%" />
+  <img src="assets/generator_screen.png" width="30%" />
+</p>
 
 ## 🛠️ Technology Stack
 
