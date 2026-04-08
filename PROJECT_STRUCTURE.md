@@ -1,25 +1,25 @@
-# Nwexy Manager Proje Yapısı
+# Nwexy Manager Project Structure
 
-Nwexy Manager; hesaplarınızı, kimliklerinizi ve kartlarınızı yönetmeniz için tasarlanmış, güvenli bir Android uygulamasıdır.
+Nwexy Manager is a clean, secure, and modern Android application designed to manage your accounts, identities, and cards with high-level encryption.
 
-## 📂 Ana Yapı
+## 📂 Core Structure
 
-- **`adapter/`**: Liste görünümlerinin (RecyclerView) mantığını yönetir.
+- **`adapter/`**: Handles the logic for displaying lists (RecyclerView).
   - `AccountAdapter`, `CardAdapter`, `IdentityAdapter`.
-- **`db/`**: Veritabanı yönetimi.
-  - `DatabaseHelper`: SQLite tablolarını ve işlemlerini yönetir.
-- **`fragment/`**: Ana ekranları (Fragment'lar) içerir.
-  - `Hesaplar`, `Kart`, `Kimlikler`, `Generator`, `Settings`.
-- **`model/`**: Veri sınıfları (Data Classes).
+- **`db/`**: Database management.
+  - `DatabaseHelper`: Manages SQLite tables, transactions, and schema updates.
+- **`fragment/`**: Main UI screens implemented as fragments.
+  - `Accounts`, `Cards`, `Identities`, `Generator`, `Settings`.
+- **`model/`**: Data classes representing the core entities.
   - `Account`, `Card`, `Identity`, `User`.
-- **`util/`**: Yardımcı sınıflar ve yöneticiler.
-  - `CryptoManager`: AES-256 şifreleme ve deşifreleme işlemleri.
-  - `SessionManager`: Kullanıcı giriş oturumları.
-  - `PreferencesManager`: Uygulama genelindeki ayarlar (Tema, Dil).
-- **`LoginActivity`, `MainActivity`, `RegisterActivity`**: Uygulamanın ana giriş noktaları ve aktiviteleri.
+- **`util/`**: Utilities and singleton managers.
+  - `CryptoManager`: AES-256 encryption/decryption using Android Keystore.
+  - `SessionManager`: Manages user login sessions.
+  - `PreferencesManager`: Handles app-wide settings like Theme and Language.
+- **`LoginActivity`, `MainActivity`, `RegisterActivity`**: The primary entry points and activities of the application.
 
-## 🎨 Kaynaklar (`res/`)
+## 🎨 Resources (`res/`)
 
-- **`layout/`**: Aktivite, fragment ve diyalogların XML tasarım dosyaları.
-- **`values/`**: Renkler, metinler (TR/EN) ve temalar gibi global değerler.
-- **`drawable/`**: İkonlar ve görsel varlıklar.
+- **`layout/`**: XML layout files for activities, fragments, and dialogs.
+- **`values/`**: Global values including colors, strings (TR/EN), and themes.
+- **`drawable/`**: Vector icons and visual assets.
