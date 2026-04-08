@@ -28,7 +28,7 @@ Security is the core of Nwexy Manager.
 
 ## 🛠️ Technology Stack
 
-- **Language**: Kotlin
+- **Language**: Java + Kotlin
 - **Database**: SQLite (Room-less implementation for maximum control)
 - **Design**: Material 3 Design
 - **Encryption**: AES-256-GCM
