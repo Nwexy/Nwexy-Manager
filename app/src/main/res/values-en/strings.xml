@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nwexy Manager</string>
+
+    <!-- Auth -->
+    <string name="login_title">Login</string>
+    <string name="register_title">Create Account</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="password_confirm">Confirm Password</string>
+    <string name="login_button">Login</string>
+    <string name="register_button">Register</string>
+    <string name="no_account">Don\'t have an account? Register</string>
+    <string name="has_account">Already have an account? Login</string>
+    <string name="login_error">Invalid username or password</string>
+    <string name="register_success">Account created successfully!</string>
+    <string name="username_exists">This username is already taken</string>
+    <string name="password_mismatch">Passwords do not match</string>
+    <string name="username_required">Username is required</string>
+    <string name="password_required">Password is required</string>
+    <string name="password_min_length">Password must be at least 8 characters</string>
+    <string name="password_needs_uppercase">Password must contain at least one uppercase letter</string>
+    <string name="password_needs_lowercase">Password must contain at least one lowercase letter</string>
+    <string name="password_needs_digit">Password must contain at least one digit</string>
+    <string name="password_needs_special">Password must contain at least one special character</string>
+    <string name="welcome_text">Welcome to your vault</string>
+    <string name="app_tagline">Your passwords are safe</string>
+
+    <!-- Password Strength -->
+    <string name="strength_weak">Weak</string>
+    <string name="strength_medium">Medium</string>
+    <string name="strength_strong">Strong</string>
+    <string name="strength_very_strong">Very Strong</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_hesaplar">Accounts</string>
+    <string name="nav_kimlikler">Identities</string>
+    <string name="nav_kart">Cards</string>
+    <string name="nav_generator">Generator</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Hesaplar (Accounts) -->
+    <string name="add_account">Add Account</string>
+    <string name="edit_account">Edit Account</string>
+    <string name="site_name">Site / App Name</string>
+    <string name="account_username">Username</string>
+    <string name="account_password">Password</string>
+    <string name="no_accounts">No accounts saved yet</string>
+    <string name="account_added">Account added successfully</string>
+    <string name="account_deleted">Account deleted</string>
+
+    <!-- Kimlikler (Identities) -->
+    <string name="add_identity">Add Identity</string>
+    <string name="edit_identity">Edit Identity</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="tc_no">ID Number</string>
+    <string name="birth_date">Birth Date</string>
+    <string name="address">Address</string>
+    <string name="no_identities">No identities saved yet</string>
+    <string name="identity_added">Identity added successfully</string>
+    <string name="identity_deleted">Identity deleted</string>
+
+    <!-- Kartlar (Cards) -->
+    <string name="add_card">Add Card</string>
+    <string name="edit_card">Edit Card</string>
+    <string name="card_name">Card Name</string>
+    <string name="card_number">Card Number</string>
+    <string name="expiry_date">Expiry Date</string>
+    <string name="cvv">CVV</string>
+    <string name="no_cards">No cards saved yet</string>
+    <string name="card_added">Card added successfully</string>
+    <string name="card_deleted">Card deleted</string>
+
+    <!-- Actions -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied!</string>
+    <string name="delete_confirm">Are you sure you want to delete?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="logout">Logout</string>
+    <string name="logout_confirm">Are you sure you want to logout?</string>
+
+    <!-- Validation -->
+    <string name="field_required">This field is required</string>
+    <string name="invalid_tc">Please enter a valid ID number</string>
+    <string name="invalid_card_number">Please enter a valid card number</string>
+    <string name="invalid_cvv">Please enter a valid CVV</string>
+    <string name="invalid_expiry">Please enter a valid expiry date (DD/MM)</string>
+
+    <!-- Generator -->
+    <string name="password_generator">Password Generator</string>
+    <string name="gen_refresh">Refresh</string>
+    <string name="gen_options">Options</string>
+    <string name="gen_length">Length</string>
+    <string name="gen_length_hint">Value must be between 5 and 128. Use 14 characters or more to generate a strong password.</string>
+    <string name="gen_include">Include</string>
+    <string name="gen_min_numbers">Minimum numbers</string>
+    <string name="gen_min_special">Minimum special</string>
+    <string name="gen_avoid_ambiguous">Avoid ambiguous characters</string>
+    <string name="gen_generate">Generate Password</string>
+    <string name="gen_select_type">Select at least one character type</string>
+    <string name="gen_min_exceed">Minimum values exceed total length</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_appearance_desc">Theme, text and background color</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_about">About</string>
+    <string name="settings_about_desc">Application information</string>
+
+    <!-- Appearance -->
+    <string name="appearance_theme">Theme</string>
+    <string name="appearance_text_color">Text Color</string>
+    <string name="appearance_bg_color">Background Color</string>
+    <string name="appearance_pick_color">Pick Color</string>
+    <string name="appearance_reset">Reset</string>
+    <string name="appearance_select">Select</string>
+
+    <!-- Language -->
+    <string name="lang_select">Select application language</string>
+    <string name="lang_turkish">Türkçe</string>
+    <string name="lang_english">English</string>
+
+    <!-- About -->
+    <string name="about_mustafa">Mustafa Deniz Sarı</string>
+    <string name="about_class">11/B Bilişim</string>
+    <string name="about_no">686</string>
+    <string name="about_portfolio">Portfolio</string>
+    <string name="about_close">Close</string>
+</resources>

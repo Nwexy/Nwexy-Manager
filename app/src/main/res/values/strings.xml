@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nwexy Manager</string>
+
+    <!-- Auth -->
+    <string name="login_title">Giriş Yap</string>
+    <string name="register_title">Hesap Oluştur</string>
+    <string name="username">Kullanıcı Adı</string>
+    <string name="password">Şifre</string>
+    <string name="password_confirm">Şifre Tekrar</string>
+    <string name="login_button">Giriş Yap</string>
+    <string name="register_button">Kayıt Ol</string>
+    <string name="no_account">Hesabınız yok mu? Kayıt olun</string>
+    <string name="has_account">Zaten hesabınız var mı? Giriş yapın</string>
+    <string name="login_error">Kullanıcı adı veya şifre hatalı</string>
+    <string name="register_success">Hesap başarıyla oluşturuldu!</string>
+    <string name="username_exists">Bu kullanıcı adı zaten kullanılıyor</string>
+    <string name="password_mismatch">Şifreler eşleşmiyor</string>
+    <string name="username_required">Kullanıcı adı zorunludur</string>
+    <string name="password_required">Şifre zorunludur</string>
+    <string name="password_min_length">Şifre en az 8 karakter olmalıdır</string>
+    <string name="password_needs_uppercase">Şifre en az bir büyük harf içermelidir</string>
+    <string name="password_needs_lowercase">Şifre en az bir küçük harf içermelidir</string>
+    <string name="password_needs_digit">Şifre en az bir rakam içermelidir</string>
+    <string name="password_needs_special">Şifre en az bir özel karakter içermelidir</string>
+    <string name="welcome_text">Kasanıza hoş geldiniz</string>
+    <string name="app_tagline">Şifreleriniz güvende</string>
+
+    <!-- Password Strength -->
+    <string name="strength_weak">Zayıf</string>
+    <string name="strength_medium">Orta</string>
+    <string name="strength_strong">Güçlü</string>
+    <string name="strength_very_strong">Çok Güçlü</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_hesaplar">Hesaplar</string>
+    <string name="nav_kimlikler">Kimlikler</string>
+    <string name="nav_kart">Kartlar</string>
+
+    <!-- Hesaplar (Accounts) -->
+    <string name="add_account">Hesap Ekle</string>
+    <string name="edit_account">Hesap Düzenle</string>
+    <string name="site_name">Site / Uygulama Adı</string>
+    <string name="account_username">Kullanıcı Adı</string>
+    <string name="account_password">Şifre</string>
+    <string name="no_accounts">Henüz kayıtlı hesap yok</string>
+    <string name="account_added">Hesap başarıyla eklendi</string>
+    <string name="account_deleted">Hesap silindi</string>
+
+    <!-- Kimlikler (Identities) -->
+    <string name="add_identity">Kimlik Ekle</string>
+    <string name="edit_identity">Kimlik Düzenle</string>
+    <string name="first_name">Ad</string>
+    <string name="last_name">Soyad</string>
+    <string name="tc_no">TC Kimlik No</string>
+    <string name="birth_date">Doğum Tarihi</string>
+    <string name="address">Adres</string>
+    <string name="no_identities">Henüz kayıtlı kimlik yok</string>
+    <string name="identity_added">Kimlik başarıyla eklendi</string>
+    <string name="identity_deleted">Kimlik silindi</string>
+
+    <!-- Kartlar (Cards) -->
+    <string name="add_card">Kart Ekle</string>
+    <string name="edit_card">Kart Düzenle</string>
+    <string name="card_name">Kart Adı</string>
+    <string name="card_number">Kart Numarası</string>
+    <string name="expiry_date">Son Kullanma Tarihi</string>
+    <string name="cvv">CVV</string>
+    <string name="no_cards">Henüz kayıtlı kart yok</string>
+    <string name="card_added">Kart başarıyla eklendi</string>
+    <string name="card_deleted">Kart silindi</string>
+
+    <!-- Actions -->
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="delete">Sil</string>
+    <string name="copy">Kopyala</string>
+    <string name="copied">Kopyalandı!</string>
+    <string name="delete_confirm">Silmek istediğinize emin misiniz?</string>
+    <string name="yes">Evet</string>
+    <string name="no">Hayır</string>
+    <string name="logout">Çıkış Yap</string>
+    <string name="logout_confirm">Çıkış yapmak istediğinize emin misiniz?</string>
+
+    <!-- Validation -->
+    <string name="field_required">Bu alan zorunludur</string>
+    <string name="invalid_tc">Geçerli bir TC Kimlik No giriniz</string>
+    <string name="invalid_card_number">Geçerli bir kart numarası giriniz</string>
+    <string name="invalid_cvv">Geçerli bir CVV giriniz</string>
+    <string name="invalid_expiry">Geçerli bir son kullanma tarihi giriniz (GG/AA)</string>
+
+    <!-- Bottom Nav - New -->
+    <string name="nav_generator">Generator</string>
+    <string name="nav_settings">Ayarlar</string>
+
+    <!-- Generator -->
+    <string name="password_generator">Şifre Oluşturucu</string>
+    <string name="gen_refresh">Yenile</string>
+    <string name="gen_options">Seçenekler</string>
+    <string name="gen_length">Uzunluk</string>
+    <string name="gen_length_hint">Değer 5 ile 128 arasında olmalıdır. Güçlü bir şifre için 14 veya daha fazla karakter kullanın.</string>
+    <string name="gen_include">Dahil Et</string>
+    <string name="gen_min_numbers">Minimum rakam</string>
+    <string name="gen_min_special">Minimum özel</string>
+    <string name="gen_avoid_ambiguous">Belirsiz karakterlerden kaçın</string>
+    <string name="gen_generate">Şifre Oluştur</string>
+    <string name="gen_select_type">En az bir karakter türü seçin</string>
+    <string name="gen_min_exceed">Minimum değerler toplam uzunluğu aşıyor</string>
+
+    <!-- Settings -->
+    <string name="settings">Ayarlar</string>
+    <string name="settings_appearance">Görünüm</string>
+    <string name="settings_appearance_desc">Tema, yazı ve arka plan rengi</string>
+    <string name="settings_language">Dil</string>
+    <string name="settings_about">Hakkında</string>
+    <string name="settings_about_desc">Uygulama bilgileri</string>
+
+    <!-- Appearance -->
+    <string name="appearance_theme">Tema</string>
+    <string name="appearance_text_color">Yazı Rengi</string>
+    <string name="appearance_bg_color">Arka Plan Rengi</string>
+    <string name="appearance_pick_color">Renk Seç</string>
+    <string name="appearance_reset">Sıfırla</string>
+    <string name="appearance_select">Seç</string>
+
+    <!-- Language -->
+    <string name="lang_select">Uygulama dilini seçin</string>
+    <string name="lang_turkish">Türkçe</string>
+    <string name="lang_english">English</string>
+
+    <!-- About -->
+    <string name="about_mustafa">Mustafa Deniz Sarı</string>
+    <string name="about_class">11/B Bilişim</string>
+    <string name="about_no">686</string>
+    <string name="about_portfolio">Portfolyo</string>
+    <string name="about_close">Kapat</string>
+
+    <!-- Delete Account -->
+    <string name="delete_account">Hesabı Sil</string>
+    <string name="delete_account_desc">Tüm verilerinizi kalıcı olarak siler</string>
+    <string name="delete_account_confirm">Hesabınızı silmek istediğinizden emin misiniz? Bu işlem geri alınamaz ve tüm verileriniz silinecektir.</string>
+    <string name="delete_account_success">Hesabınız ve tüm verileriniz başarıyla silindi</string>
+    <string name="delete_account_error">Hesap silinirken bir hata oluştu</string>
+
+    <!-- Identity Update -->
+    <string name="serial_no">Seri No</string>
+</resources>

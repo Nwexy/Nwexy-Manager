@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette -->
+    <color name="primary">#FF6C63FF</color>
+    <color name="primary_dark">#FF5A52E0</color>
+    <color name="primary_light">#FF8B85FF</color>
+    <color name="on_primary">#FFFFFFFF</color>
+
+    <!-- Secondary / Accent -->
+    <color name="secondary">#FF00D9FF</color>
+    <color name="secondary_dark">#FF00B8D4</color>
+    <color name="on_secondary">#FF000000</color>
+
+    <!-- Background & Surface -->
+    <color name="background">#FF0D1117</color>
+    <color name="surface">#FF161B22</color>
+    <color name="surface_variant">#FF1C2333</color>
+    <color name="surface_elevated">#FF21273D</color>
+    <color name="on_background">#FFFFFFFF</color>
+    <color name="on_surface">#FFFFFFFF</color>
+    <color name="on_surface_secondary">#FFB0B8C8</color>
+
+    <!-- Status Colors -->
+    <color name="error">#FFFF6B6B</color>
+    <color name="success">#FF00E676</color>
+    <color name="warning">#FFFFC107</color>
+
+    <!-- Input Fields -->
+    <color name="input_background">#FF1C2333</color>
+    <color name="input_border">#FF2D3748</color>
+    <color name="input_border_focused">#FF6C63FF</color>
+    <color name="input_hint">#FF6B7280</color>
+
+    <!-- Bottom Navigation -->
+    <color name="bottom_nav_bg">#FF0D1117</color>
+    <color name="bottom_nav_active">#FF6C63FF</color>
+    <color name="bottom_nav_inactive">#FF6B7280</color>
+
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#FF6C63FF</color>
+    <color name="gradient_end">#FF00D9FF</color>
+    <color name="gradient_dark_start">#FF0D1117</color>
+    <color name="gradient_dark_end">#FF161B22</color>
+
+    <!-- Card Type Colors -->
+    <color name="type_account">#FF6C63FF</color>
+    <color name="type_identity">#FF00D9FF</color>
+    <color name="type_card">#FFFF6B9D</color>
+
+    <!-- Misc -->
+    <color name="divider">#FF2D3748</color>
+    <color name="ripple">#336C63FF</color>
+    <color name="overlay">#99000000</color>
+
+    <!-- Password Strength -->
+    <color name="strength_weak">#FFFF6B6B</color>
+    <color name="strength_medium">#FFFFC107</color>
+    <color name="strength_strong">#FF00E676</color>
+
+    <!-- Neon Theme Colors -->
+    <color name="neon_primary">#FFFF00FF</color>
+    <color name="neon_secondary">#FF00FFFF</color>
+    <color name="neon_background">#FF0A0A1A</color>
+    <color name="neon_surface">#FF12122B</color>
+    <color name="neon_on_surface">#FFFF00FF</color>
+    <color name="neon_accent">#FF39FF14</color>
+
+    <!-- Light Theme Colors -->
+    <color name="light_background">#FFEBEDF0</color>
+    <color name="light_surface">#FFFFFFFF</color>
+    <color name="light_on_background">#FF1A1A2E</color>
+    <color name="light_on_surface">#FF1A1A2E</color>
+    <color name="light_on_surface_secondary">#FF6B7280</color>
+    <color name="light_divider">#FFDDE1E7</color>
+    <color name="light_outline">#FFE2E8F0</color>
+    <color name="light_input_bg">#FFF0F0F5</color>
+    <color name="light_input_border">#FFD0D0D8</color>
+</resources>
