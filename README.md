@@ -40,7 +40,3 @@ Please refer to [PROJECT_STRUCTURE.md](./PROJECT_STRUCTURE.md) for a detailed br
 ## 📜 Download
 
 You can find the latest stable APK in the **[Releases](https://github.com/Nwexy/Nwexy-Manager/releases)** section.
-
----
-
-Designed and developed with ❤️ by **Nwexy**.
